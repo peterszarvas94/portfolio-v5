@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Start and stop the live-reload dev server (`mise run dev`) in the background, one per worktree.
 #
-# Usage (from the repo or any worktree; T3's project scripts set T3CODE_WORKTREE_PATH):
+# Usage (from the repo or any worktree):
 #   scripts/dev-server.sh start     start it if it is not running, wait until it answers, print the URL
 #   scripts/dev-server.sh stop      stop it
 #   scripts/dev-server.sh restart   stop, then start
@@ -15,8 +15,8 @@ set -euo pipefail
 
 die() { echo "dev-server: $*" >&2; exit 1; }
 
-root="$(git -C "${T3CODE_WORKTREE_PATH:-$PWD}" rev-parse --show-toplevel 2>/dev/null)" ||
-  die "not in a git worktree: ${T3CODE_WORKTREE_PATH:-$PWD}"
+root="$(git rev-parse --show-toplevel 2>/dev/null)" ||
+  die "not in a git worktree: $PWD"
 state="$root/.dev"
 pidfile="$state/pid" envfile="$state/env" logfile="$state/log"
 
