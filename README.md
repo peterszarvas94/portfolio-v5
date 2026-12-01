@@ -1,6 +1,6 @@
 # Péter Szarvas
 
-A deliberately small, single-page portfolio and résumé, built as a static site. A templ template is rendered to `public/index.html` at build time; Caddy serves the files. IBM Plex Mono is self-hosted; its license is in `static/fonts/OFL.txt`.
+A deliberately small, single-page portfolio and résumé, built as a static site. A templ template is rendered to `public/index.html` at build time; Caddy serves the files. OpenMono is self-hosted; its license is in `static/fonts/OFL.txt`.
 
 ## Develop
 
@@ -16,11 +16,11 @@ Career content lives in `templates/page.templ`. Employer year ranges come from t
 
 ## Typography and styles
 
-`static/style.css` uses native CSS nesting and shared `:root` variables. IBM Plex Mono has four text roles: title (24px, bold), section heading (20px, bold), body (16px, regular; company and project headings bold, "Tech stack:" labels italic), and secondary text (13px, regular). Screen sizes use rem units. Dates, notes and project descriptions share the same muted style. Print overrides the four size tokens to 18/12/10/9pt. Change the role tokens rather than adding one-off sizes.
+`static/style.css` uses native CSS nesting and shared `:root` variables. OpenMono has four text roles: title (24px, bold), section heading (20px, bold), body (16px, regular; company and project headings bold, "Tech stack:" labels italic), and secondary text (13px, regular). Screen sizes use rem units. Dates, notes and project descriptions share the same muted style. Print overrides the four size tokens to 18/12/10/9pt. Change the role tokens rather than adding one-off sizes.
 
 ## Logo and icons
 
-The logo is a "P" in IBM Plex Mono Bold, black on an amber square with an inked border. `templates/logo.go` reads the bold font file and converts the glyph outline to a path (an SVG image cannot load web fonts), then draws every format from it. The page inlines the SVG as a data URI for the favicon.
+The logo is a "P" in OpenMono Bold, black on an amber square with an inked border. `templates/logo.go` reads the bold font file and converts the glyph outline to a path (an SVG image cannot load web fonts), then draws every format from it. The page inlines the SVG as a data URI for the favicon.
 
 `mise run brand` writes the files below to `static/brand/`; they are committed. Regenerate them after changing the logo, the name or the intro.
 

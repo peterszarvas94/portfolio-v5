@@ -18,12 +18,12 @@ import (
 	"golang.org/x/image/vector"
 )
 
-// The logo is a "P" from IBM Plex Mono Bold, ink on an amber square with an inked border.
+// The logo is a "P" from OpenMono Bold, ink on an amber square with an inked border.
 // It is drawn on a 32-unit square: the border is 1.5 units wide and the glyph's ink box is
 // 20 units tall, centred. Colours mirror the CSS tokens.
 const (
-	fontRegular = "static/fonts/IBMPlexMono-Regular.ttf"
-	fontBold    = "static/fonts/IBMPlexMono-Bold.ttf"
+	fontRegular = "templates/fonts/OpenMono-Regular.ttf"
+	fontBold    = "templates/fonts/OpenMono-Bold.ttf"
 
 	logoBox    = 32.0
 	logoBorder = 1.5
